@@ -10,7 +10,7 @@ Para futuras equipes de desenvolvimento, entendo o desafio de trabalhar com cód
 
 <h2>Sobre o autor</h2>
 <strong></b>Pedro Daniluz:</strong>
-Sou aluno do curso de Engenharia de Computação na FIAP. Meu envolvimento com a programação começou no início de 2023, e desde então, desenvolvi uma paixão por este campo. Para este aplicativo, baseei-me na minha formação Flutter na Alura(c) e no livro "Código Limpo" de Robert C. Martin.
+Sou aluno do curso de Engenharia de Computação na FIAP. Meu envolvimento com a programação começou no início de 2023, e desde então, desenvolvi uma paixão por este campo. Para este aplicativo, baseei-me na minha formação Flutter na Alura(c).
 <br><br>
 <strong></b>Maria Eduarda Goda:</strong>
 Sou estudante de Engenharia de Computação na FIAP. Comecei a programar no ensino médio, entre 2020 e 2022. Tenho muito interesse em tecnologia e me dedico ao máximo em todos os projetos que participo, contribuindo ativamente tanto na parte burocrática quanto na criativa.
